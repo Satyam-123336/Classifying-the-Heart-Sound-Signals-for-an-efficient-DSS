@@ -1,0 +1,9 @@
+{
+  "weight_source": "cv_accuracy_power4",
+  "models": {
+    "svm": 0.28303932743864113,
+    "gradient_boosting": 0.11762267195303895,
+    "histogram_gradient_boosting": 0.28058203978055163,
+    "random_forest": 0.3187559608277682
+  }
+}
